@@ -5,24 +5,132 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TCR - Top Car Racers</title>
 <style>
-  body{font-family:Arial,sans-serif;max-width:800px;margin:auto;padding:20px;line-height:1.6;color:#222;text-align:center}
-  h1{color:#111}
-  ul{list-style:none;padding:0}
-  li{margin:12px 0}
-  a{color:#0a58ca;font-size:18px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Segoe UI',Arial,sans-serif;
+    background:#0b0b10;
+    color:#fff;
+    min-height:100vh;
+  }
+  .hero{
+    text-align:center;
+    padding:90px 20px 70px;
+    background:
+      radial-gradient(circle at 50% 0%,rgba(255,60,40,.35),transparent 60%),
+      repeating-linear-gradient(135deg,#12121a 0 20px,#0f0f16 20px 40px);
+    border-bottom:4px solid #ff3c28;
+  }
+  .badge{
+    display:inline-block;
+    background:#ff3c28;
+    padding:6px 16px;
+    border-radius:20px;
+    font-size:13px;
+    letter-spacing:2px;
+    font-weight:700;
+    margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:clamp(38px,8vw,72px);
+    font-weight:900;
+    font-style:italic;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+  .hero h1 span{color:#ff3c28}
+  .hero p{
+    max-width:520px;
+    margin:18px auto 0;
+    color:#b8b8c6;
+    font-size:18px;
+    line-height:1.6;
+  }
+  .features{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    justify-content:center;
+    padding:50px 20px 20px;
+    max-width:900px;
+    margin:auto;
+  }
+  .card{
+    flex:1 1 220px;
+    background:#16161f;
+    border:1px solid #2a2a38;
+    border-radius:14px;
+    padding:26px 20px;
+    text-align:center;
+    transition:.25s;
+  }
+  .card:hover{transform:translateY(-6px);border-color:#ff3c28}
+  .card .icon{font-size:36px;margin-bottom:10px}
+  .card h3{margin-bottom:8px}
+  .card p{color:#9a9aab;font-size:14px;line-height:1.5}
+  .links{
+    text-align:center;
+    padding:40px 20px;
+  }
+  .links h2{margin-bottom:20px}
+  .btn{
+    display:inline-block;
+    margin:8px;
+    padding:12px 26px;
+    border:2px solid #ff3c28;
+    border-radius:30px;
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    transition:.25s;
+  }
+  .btn:hover{background:#ff3c28}
+  footer{
+    text-align:center;
+    padding:30px 20px;
+    color:#777;
+    font-size:14px;
+    border-top:1px solid #1f1f2b;
+  }
+  footer a{color:#ff3c28;text-decoration:none}
 </style>
 </head>
 <body>
-<h1>TCR - Top Car Racers</h1>
-<p>A car racing game. Race, collect cars and become the top racer!</p>
 
-<h2>Legal and Support</h2>
-<ul>
-  <li><a href="privacy-policy.html">Privacy Policy</a></li>
-  <li><a href="terms-of-service.html">Terms of Service</a></li>
-  <li><a href="delete-account.html">Delete Account</a></li>
-</ul>
+<section class="hero">
+  <div class="badge">RACING GAME</div>
+  <h1>TCR <span>Top Car Racers</span></h1>
+  <p>Race fast, collect cars and become the top racer on the track!</p>
+</section>
 
-<p>Support: <a href="mailto:lixervsupport@gmail.com">lixervsupport@gmail.com</a></p>
+<section class="features">
+  <div class="card">
+    <div class="icon">🏎️</div>
+    <h3>Fast Racing</h3>
+    <p>Smooth and exciting car racing action.</p>
+  </div>
+  <div class="card">
+    <div class="icon">🚗</div>
+    <h3>Collect Cars</h3>
+    <p>Unlock and upgrade your favourite cars.</p>
+  </div>
+  <div class="card">
+    <div class="icon">🏆</div>
+    <h3>Become Top Racer</h3>
+    <p>Win races and climb to the top.</p>
+  </div>
+</section>
+
+<section class="links">
+  <h2>Legal and Support</h2>
+  <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+  <a class="btn" href="terms-of-service.html">Terms of Service</a>
+  <a class="btn" href="delete-account.html">Delete Account</a>
+</section>
+
+<footer>
+  Support: <a href="mailto:lixervsupport@gmail.com">lixervsupport@gmail.com</a><br>
+  &copy; 2026 TCR - Top Car Racers
+</footer>
+
 </body>
 </html>
